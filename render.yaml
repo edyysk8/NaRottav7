@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: narotta-api
+    env: node
+    rootDir: apps/backend
+    buildCommand: npm install && npm run build
+    startCommand: npm run start:prod
+  - type: web
+    name: narotta-realtime
+    env: node
+    rootDir: apps/realtime
+    buildCommand: npm install && npm run build
+    startCommand: npm run start

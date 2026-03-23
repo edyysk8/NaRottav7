@@ -1,0 +1,13 @@
+{
+  "name": "narotta-realtime",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "echo ok",
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
